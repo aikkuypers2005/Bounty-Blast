@@ -1,0 +1,8 @@
+release/
+installer/*.exe
+processing/BountyBlast/windows-amd64/
+BountyBlast-Windows/
+GAME_PLAN.md
+*.log
+.DS_Store
+Thumbs.db

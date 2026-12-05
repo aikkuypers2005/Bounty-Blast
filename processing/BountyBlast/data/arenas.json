@@ -1,0 +1,799 @@
+[
+  {
+    "id": "saloon",
+    "name": "Dusty Saloon",
+    "bg": "saloon",
+    "sky": "#2a1812",
+    "floorColor": "#6b3e22",
+    "trimColor": "#a66838",
+    "desc": "Balconies, saloon tables & a drop chandelier.",
+    "solids": [
+      {
+        "x": 0,
+        "y": 244,
+        "w": 480,
+        "h": 26,
+        "mat": "wood"
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 244,
+        "mat": "stone"
+      },
+      {
+        "x": 466,
+        "y": 0,
+        "w": 14,
+        "h": 244,
+        "mat": "stone"
+      }
+    ],
+    "planks": [
+      {
+        "x": 14,
+        "y": 176,
+        "w": 130
+      },
+      {
+        "x": 336,
+        "y": 176,
+        "w": 130
+      },
+      {
+        "x": 168,
+        "y": 132,
+        "w": 144
+      },
+      {
+        "x": 40,
+        "y": 98,
+        "w": 96
+      },
+      {
+        "x": 344,
+        "y": 98,
+        "w": 96
+      }
+    ],
+    "props": [
+      {
+        "kind": "table",
+        "x": 112,
+        "y": 244
+      },
+      {
+        "kind": "table",
+        "x": 240,
+        "y": 244
+      },
+      {
+        "kind": "table",
+        "x": 368,
+        "y": 244
+      },
+      {
+        "kind": "crate",
+        "x": 64,
+        "y": 176
+      },
+      {
+        "kind": "crate",
+        "x": 416,
+        "y": 176
+      },
+      {
+        "kind": "tnt",
+        "x": 196,
+        "y": 132
+      },
+      {
+        "kind": "tnt",
+        "x": 284,
+        "y": 132
+      }
+    ],
+    "gimmick": {
+      "type": "chandelier",
+      "x": 240,
+      "y": 66,
+      "ropeTop": 18
+    },
+    "spawns": [
+      {
+        "x": 56,
+        "y": 244,
+        "dir": 1
+      },
+      {
+        "x": 424,
+        "y": 244,
+        "dir": -1
+      },
+      {
+        "x": 84,
+        "y": 176,
+        "dir": 1
+      },
+      {
+        "x": 396,
+        "y": 176,
+        "dir": -1
+      }
+    ],
+    "crateZones": [
+      80,
+      160,
+      240,
+      320,
+      400
+    ]
+  },
+  {
+    "id": "mainstreet",
+    "name": "Main Street",
+    "bg": "mainstreet",
+    "sky": "#c96f3b",
+    "floorColor": "#9c6b3e",
+    "trimColor": "#d4a36a",
+    "desc": "Town roofs, water tower & a ricochet brass bell.",
+    "solids": [
+      {
+        "x": 0,
+        "y": 244,
+        "w": 480,
+        "h": 26,
+        "mat": "earth"
+      },
+      {
+        "x": 0,
+        "y": 164,
+        "w": 16,
+        "h": 80,
+        "mat": "stone"
+      },
+      {
+        "x": 464,
+        "y": 164,
+        "w": 16,
+        "h": 80,
+        "mat": "stone"
+      },
+      {
+        "x": 204,
+        "y": 214,
+        "w": 72,
+        "h": 30,
+        "mat": "stone"
+      }
+    ],
+    "planks": [
+      {
+        "x": 16,
+        "y": 178,
+        "w": 120
+      },
+      {
+        "x": 344,
+        "y": 178,
+        "w": 120
+      },
+      {
+        "x": 156,
+        "y": 146,
+        "w": 168
+      },
+      {
+        "x": 38,
+        "y": 112,
+        "w": 104
+      },
+      {
+        "x": 338,
+        "y": 112,
+        "w": 104
+      }
+    ],
+    "props": [
+      {
+        "kind": "crate",
+        "x": 96,
+        "y": 244
+      },
+      {
+        "kind": "crate",
+        "x": 384,
+        "y": 244
+      },
+      {
+        "kind": "tnt",
+        "x": 156,
+        "y": 244
+      },
+      {
+        "kind": "tnt",
+        "x": 324,
+        "y": 244
+      },
+      {
+        "kind": "crate",
+        "x": 74,
+        "y": 178
+      },
+      {
+        "kind": "crate",
+        "x": 406,
+        "y": 178
+      }
+    ],
+    "gimmick": {
+      "type": "bell",
+      "x": 240,
+      "y": 68,
+      "r": 16
+    },
+    "spawns": [
+      {
+        "x": 54,
+        "y": 244,
+        "dir": 1
+      },
+      {
+        "x": 426,
+        "y": 244,
+        "dir": -1
+      },
+      {
+        "x": 76,
+        "y": 112,
+        "dir": 1
+      },
+      {
+        "x": 404,
+        "y": 112,
+        "dir": -1
+      }
+    ],
+    "crateZones": [
+      72,
+      160,
+      240,
+      320,
+      408
+    ]
+  },
+  {
+    "id": "train",
+    "name": "Runaway Train",
+    "bg": "train",
+    "sky": "#d97a42",
+    "floorColor": "#693424",
+    "trimColor": "#b55f38",
+    "desc": "Three speeding boxcars, steam vents & lethal drops.",
+    "lethalBottom": true,
+    "solids": [
+      {
+        "x": 24,
+        "y": 204,
+        "w": 128,
+        "h": 42,
+        "mat": "metal"
+      },
+      {
+        "x": 176,
+        "y": 196,
+        "w": 128,
+        "h": 50,
+        "mat": "metal"
+      },
+      {
+        "x": 328,
+        "y": 204,
+        "w": 128,
+        "h": 42,
+        "mat": "metal"
+      }
+    ],
+    "planks": [
+      {
+        "x": 46,
+        "y": 144,
+        "w": 84
+      },
+      {
+        "x": 194,
+        "y": 132,
+        "w": 92
+      },
+      {
+        "x": 350,
+        "y": 144,
+        "w": 84
+      }
+    ],
+    "props": [
+      {
+        "kind": "crate",
+        "x": 108,
+        "y": 204
+      },
+      {
+        "kind": "crate",
+        "x": 372,
+        "y": 204
+      },
+      {
+        "kind": "tnt",
+        "x": 240,
+        "y": 196
+      },
+      {
+        "kind": "crate",
+        "x": 240,
+        "y": 132
+      }
+    ],
+    "gimmick": {
+      "type": "steam",
+      "vents": [
+        {
+          "x": 164,
+          "y": 212
+        },
+        {
+          "x": 316,
+          "y": 212
+        }
+      ]
+    },
+    "spawns": [
+      {
+        "x": 64,
+        "y": 204,
+        "dir": 1
+      },
+      {
+        "x": 416,
+        "y": 204,
+        "dir": -1
+      },
+      {
+        "x": 212,
+        "y": 196,
+        "dir": 1
+      },
+      {
+        "x": 268,
+        "y": 196,
+        "dir": -1
+      }
+    ],
+    "crateZones": [
+      88,
+      240,
+      392
+    ]
+  },
+  {
+    "id": "canyon",
+    "name": "Cactus Canyon",
+    "bg": "canyon",
+    "sky": "#d87e4a",
+    "floorColor": "#9e472b",
+    "trimColor": "#d17549",
+    "desc": "Angled bank-shot rock, rope bridge & prickly cacti.",
+    "lethalBottom": true,
+    "solids": [
+      {
+        "x": 0,
+        "y": 222,
+        "w": 164,
+        "h": 48,
+        "mat": "stone"
+      },
+      {
+        "x": 316,
+        "y": 222,
+        "w": 164,
+        "h": 48,
+        "mat": "stone"
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 222,
+        "mat": "stone"
+      },
+      {
+        "x": 462,
+        "y": 0,
+        "w": 18,
+        "h": 222,
+        "mat": "stone"
+      },
+      {
+        "x": 18,
+        "y": 148,
+        "w": 54,
+        "h": 16,
+        "mat": "stone"
+      },
+      {
+        "x": 408,
+        "y": 148,
+        "w": 54,
+        "h": 16,
+        "mat": "stone"
+      }
+    ],
+    "planks": [
+      {
+        "x": 86,
+        "y": 166,
+        "w": 86
+      },
+      {
+        "x": 308,
+        "y": 166,
+        "w": 86
+      },
+      {
+        "x": 186,
+        "y": 118,
+        "w": 108
+      }
+    ],
+    "props": [
+      {
+        "kind": "cactus",
+        "x": 118,
+        "y": 222
+      },
+      {
+        "kind": "cactus",
+        "x": 362,
+        "y": 222
+      },
+      {
+        "kind": "crate",
+        "x": 46,
+        "y": 148
+      },
+      {
+        "kind": "crate",
+        "x": 434,
+        "y": 148
+      },
+      {
+        "kind": "tnt",
+        "x": 240,
+        "y": 118
+      }
+    ],
+    "gimmick": {
+      "type": "canyon",
+      "bridge": {
+        "x": 164,
+        "y": 222,
+        "w": 152,
+        "segs": 4
+      },
+      "bumpers": [
+        {
+          "x": 18,
+          "y": 74,
+          "w": 28,
+          "h": 28,
+          "nx": 0.707,
+          "ny": 0.707
+        },
+        {
+          "x": 434,
+          "y": 74,
+          "w": 28,
+          "h": 28,
+          "nx": -0.707,
+          "ny": 0.707
+        }
+      ]
+    },
+    "spawns": [
+      {
+        "x": 56,
+        "y": 222,
+        "dir": 1
+      },
+      {
+        "x": 424,
+        "y": 222,
+        "dir": -1
+      },
+      {
+        "x": 122,
+        "y": 166,
+        "dir": 1
+      },
+      {
+        "x": 358,
+        "y": 166,
+        "dir": -1
+      }
+    ],
+    "crateZones": [
+      64,
+      130,
+      240,
+      350,
+      416
+    ]
+  },
+  {
+    "id": "mine",
+    "name": "Gold Mine",
+    "bg": "mine",
+    "sky": "#1d161a",
+    "floorColor": "#4c382c",
+    "trimColor": "#8c694a",
+    "desc": "Chain-reaction TNT & a rolling iron minecart.",
+    "solids": [
+      {
+        "x": 0,
+        "y": 244,
+        "w": 480,
+        "h": 26,
+        "mat": "stone"
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 244,
+        "mat": "stone"
+      },
+      {
+        "x": 464,
+        "y": 0,
+        "w": 16,
+        "h": 244,
+        "mat": "stone"
+      },
+      {
+        "x": 204,
+        "y": 152,
+        "w": 72,
+        "h": 16,
+        "mat": "stone"
+      }
+    ],
+    "planks": [
+      {
+        "x": 16,
+        "y": 186,
+        "w": 132
+      },
+      {
+        "x": 332,
+        "y": 186,
+        "w": 132
+      },
+      {
+        "x": 64,
+        "y": 120,
+        "w": 112
+      },
+      {
+        "x": 304,
+        "y": 120,
+        "w": 112
+      },
+      {
+        "x": 182,
+        "y": 84,
+        "w": 116
+      }
+    ],
+    "props": [
+      {
+        "kind": "tnt",
+        "x": 120,
+        "y": 186
+      },
+      {
+        "kind": "tnt",
+        "x": 240,
+        "y": 152
+      },
+      {
+        "kind": "tnt",
+        "x": 360,
+        "y": 186
+      },
+      {
+        "kind": "tnt",
+        "x": 144,
+        "y": 244
+      },
+      {
+        "kind": "tnt",
+        "x": 336,
+        "y": 244
+      },
+      {
+        "kind": "crate",
+        "x": 96,
+        "y": 120
+      },
+      {
+        "kind": "crate",
+        "x": 384,
+        "y": 120
+      }
+    ],
+    "gimmick": {
+      "type": "minecart",
+      "minX": 28,
+      "maxX": 452,
+      "y": 244,
+      "speed": 1.65
+    },
+    "spawns": [
+      {
+        "x": 56,
+        "y": 186,
+        "dir": 1
+      },
+      {
+        "x": 424,
+        "y": 186,
+        "dir": -1
+      },
+      {
+        "x": 96,
+        "y": 120,
+        "dir": 1
+      },
+      {
+        "x": 384,
+        "y": 120,
+        "dir": -1
+      }
+    ],
+    "crateZones": [
+      80,
+      168,
+      240,
+      312,
+      400
+    ]
+  },
+  {
+    "id": "border",
+    "name": "The Original Border",
+    "bg": "border",
+    "sky": "#6ec4f5",
+    "floorColor": "#4c993b",
+    "trimColor": "#76c456",
+    "desc": "Classic Cowboyspel divider line, hay bales & tumbleweeds.",
+    "solids": [
+      {
+        "x": 0,
+        "y": 244,
+        "w": 480,
+        "h": 26,
+        "mat": "earth"
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 244,
+        "mat": "stone"
+      },
+      {
+        "x": 470,
+        "y": 0,
+        "w": 10,
+        "h": 244,
+        "mat": "stone"
+      }
+    ],
+    "planks": [
+      {
+        "x": 38,
+        "y": 182,
+        "w": 104
+      },
+      {
+        "x": 338,
+        "y": 182,
+        "w": 104
+      },
+      {
+        "x": 96,
+        "y": 124,
+        "w": 96
+      },
+      {
+        "x": 288,
+        "y": 124,
+        "w": 96
+      }
+    ],
+    "props": [
+      {
+        "kind": "hay",
+        "x": 164,
+        "y": 244
+      },
+      {
+        "kind": "hay",
+        "x": 316,
+        "y": 244
+      },
+      {
+        "kind": "hay",
+        "x": 196,
+        "y": 244
+      },
+      {
+        "kind": "hay",
+        "x": 284,
+        "y": 244
+      },
+      {
+        "kind": "crate",
+        "x": 84,
+        "y": 182
+      },
+      {
+        "kind": "crate",
+        "x": 396,
+        "y": 182
+      },
+      {
+        "kind": "tnt",
+        "x": 146,
+        "y": 124
+      },
+      {
+        "kind": "tnt",
+        "x": 334,
+        "y": 124
+      }
+    ],
+    "gimmick": {
+      "type": "border",
+      "dividerX": 240
+    },
+    "spawns": [
+      {
+        "x": 64,
+        "y": 244,
+        "dir": 1
+      },
+      {
+        "x": 416,
+        "y": 244,
+        "dir": -1
+      },
+      {
+        "x": 122,
+        "y": 182,
+        "dir": 1
+      },
+      {
+        "x": 358,
+        "y": 182,
+        "dir": -1
+      }
+    ],
+    "crateZones": [
+      76,
+      152,
+      328,
+      404
+    ]
+  }
+]

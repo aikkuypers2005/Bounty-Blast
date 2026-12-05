@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Bounty Blast — Online Multi-Frame Test</title>
+  <style>
+    html, body { margin: 0; background: #120e18; color: #f0e8d8; font-family: monospace; }
+    #bar { padding: 8px 12px; background: #20182b; display: flex; gap: 16px; align-items: center; }
+    #grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; }
+    iframe { width: 100%; height: 320px; border: 2px solid #5c4b6e; background: #000; }
+    #log { padding: 8px 12px; font-size: 13px; color: #a8ecff; }
+  </style>
+</head>
+<body>
+  <div id="bar">
+    <strong>Bounty Blast Online Test</strong>
+    <span id="status">Starting...</span>
+  </div>
+  <div id="grid"></div>
+  <div id="log"></div>
+  <script>
+    const q = new URLSearchParams(location.search);
+    const guests = Math.max(1, Math.min(3, Number(q.get('guests') || 1)));
+    const dropSec = Number(q.get('drop') || 0);
+    const abc = 'ABCDEFGHJKLMNPRSTUVWXYZ';
+    let room = '';
+    for (let i = 0; i < 4; i++) room += abc[(Math.random() * abc.length) | 0];
+
+    const grid = document.getElementById('grid');
+    const st = document.getElementById('status');
+    const log = document.getElementById('log');
+    st.textContent = 'Room ' + room + ' — Host + ' + guests + ' guest(s)';
+
+    const hostFrame = document.createElement('iframe');
+    hostFrame.src = 'index.html?role=host&room=' + room + '&guests=' + guests + '&touch=0';
+    grid.appendChild(hostFrame);
+
+    const guestFrames = [];
+    setTimeout(() => {
+      for (let i = 0; i < guests; i++) {
+        const gf = document.createElement('iframe');
+        gf.src = 'index.html?role=guest&room=' + room + '&touch=0';
+        grid.appendChild(gf);
+        guestFrames.push(gf);
+      }
+    }, 900);
+
+    let dropped = false;
+    let playStartedAt = 0;
+
+    setInterval(() => {
+      try {
+        const hs = hostFrame.contentWindow && hostFrame.contentWindow.BB && hostFrame.contentWindow.BB.getState();
+        if (hs && hs.screen === 'play' && !playStartedAt) playStartedAt = Date.now();
+        if (dropSec > 0 && !dropped && playStartedAt && (Date.now() - playStartedAt) >= dropSec * 1000) {
+          dropped = true;
+          if (guestFrames[0]) guestFrames[0].remove();
+        }
+        const gs = guestFrames.map((f, idx) => {
+          try {
+            if (!f.parentNode) return 'G' + (idx + 1) + ':dropped';
+            const s = f.contentWindow && f.contentWindow.BB && f.contentWindow.BB.getState();
+            return 'G' + (idx + 1) + ':' + (s ? s.screen + (s.S ? '(t=' + s.S.tick + ')' : '') : 'gone');
+          } catch (e) { return 'G' + (idx + 1) + ':gone'; }
+        });
+        const botInfo = hs && hs.S && hs.S.players[1] ? (',p2bot=' + hs.S.players[1].bot) : '';
+        log.textContent = 'HOST:' + (hs ? hs.screen + (hs.S ? '(t=' + hs.S.tick + ',p=' + hs.S.players.length + botInfo + ')' : '(' + hs.net.status + ')') : 'init') + ' | ' + gs.join(' | ');
+      } catch (e) {}
+    }, 400);
+  </script>
+</body>
+</html>

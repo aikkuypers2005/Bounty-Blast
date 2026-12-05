@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kid",
+    "name": "The Kid",
+    "color": "#f2c97d",
+    "accent": "#d93829",
+    "traitName": "Quick Draw",
+    "traitDesc": "35% faster reload & fire rate",
+    "bio": "Cream shirt, red bandana, tall tan hat."
+  },
+  {
+    "id": "redvest",
+    "name": "Red Vest",
+    "color": "#e84133",
+    "accent": "#f5d04c",
+    "traitName": "Long Dive",
+    "traitDesc": "Longer dive-roll & shorter cooldown",
+    "bio": "Yellow shirt, crimson vest, shiny spurs."
+  },
+  {
+    "id": "sheriff",
+    "name": "Sheriff",
+    "color": "#4c9e59",
+    "accent": "#f5d04c",
+    "traitName": "Iron Badge",
+    "traitDesc": "+1 max HP, slightly slower run",
+    "bio": "Old lawman with a gold star & grey stache."
+  },
+  {
+    "id": "bandito",
+    "name": "Bandito",
+    "color": "#9b59d0",
+    "accent": "#f0eef8",
+    "traitName": "Desert Wind",
+    "traitDesc": "+16% faster running speed",
+    "bio": "Purple poncho, wide black sombrero."
+  },
+  {
+    "id": "prospector",
+    "name": "Prospector",
+    "color": "#c97b3e",
+    "accent": "#ff8a3d",
+    "traitName": "Powder Keg",
+    "traitDesc": "+30% blast radius & knockback",
+    "bio": "Dusty overalls, bowler hat, red beard."
+  },
+  {
+    "id": "calamity",
+    "name": "Calamity",
+    "color": "#34b5b0",
+    "accent": "#ff70a6",
+    "traitName": "Sky Rider",
+    "traitDesc": "+12% jump height & air control",
+    "bio": "Teal duster coat & feathered hat."
+  }
+]

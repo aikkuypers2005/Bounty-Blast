@@ -1,0 +1,3234 @@
+{
+  "parts": {
+    "kid_hat": {
+      "palette": {
+        "h": "#d9b16e",
+        "d": "#9e783f",
+        "b": "#733822"
+      },
+      "rows": [
+        "....hhh.hhh.....",
+        "....hhhhhhh.....",
+        "....hhhhhhh.....",
+        "....hbbbbbh.....",
+        ".dddddddddddddd."
+      ]
+    },
+    "kid_head": {
+      "palette": {
+        "h": "#5e3a1e",
+        "s": "#f2c19b",
+        "d": "#c98e68",
+        "e": "#1b1418",
+        "c": "#d93829",
+        "m": "#d4d8df",
+        "r": "#c44b24"
+      },
+      "rows": [
+        "...hhhhh....",
+        "..hssssss...",
+        "..hssesss...",
+        "..hssssss...",
+        "...dssssd...",
+        "...cccccc...",
+        "....cccc...."
+      ]
+    },
+    "kid_torso": {
+      "palette": {
+        "s": "#f2e4c4",
+        "d": "#c7b089",
+        "v": "#c7b089",
+        "b": "#e0b048"
+      },
+      "rows": [
+        "..svvvvvvs..",
+        ".ssvvvvvvss.",
+        ".ssvvvvvvss.",
+        ".ssvssssvss.",
+        "..svvvvvvs..",
+        "..dbbbbbbd..",
+        "..dddddddd.."
+      ]
+    },
+    "kid_legs_idle": {
+      "palette": {
+        "p": "#45618c",
+        "d": "#2d4163",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "..pppddppp..",
+        "..pp....pp..",
+        "..pp....pp..",
+        ".sbb....bbs.",
+        ".bbb....bbb."
+      ]
+    },
+    "kid_legs_run1": {
+      "palette": {
+        "p": "#45618c",
+        "d": "#2d4163",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        ".ppp....ppp.",
+        ".pp......pp.",
+        "sbb......pp.",
+        "bbb......bbs",
+        ".........bbb"
+      ]
+    },
+    "kid_legs_run2": {
+      "palette": {
+        "p": "#45618c",
+        "d": "#2d4163",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "...pppppp...",
+        "...pp..pp...",
+        "..pp....pp..",
+        "..bb....bb..",
+        ".bbb....bbb."
+      ]
+    },
+    "kid_arm": {
+      "palette": {
+        "s": "#f2e4c4",
+        "d": "#c7b089",
+        "k": "#f2c19b"
+      },
+      "rows": [
+        "sssskk",
+        "ddddkk",
+        ".ddd.."
+      ]
+    },
+    "redvest_hat": {
+      "palette": {
+        "h": "#b88248",
+        "d": "#7d5329",
+        "b": "#d93026"
+      },
+      "rows": [
+        "....hhh.hhh.....",
+        "....hhhhhhh.....",
+        "....hhhhhhh.....",
+        "....hbbbbbh.....",
+        ".dddddddddddddd."
+      ]
+    },
+    "redvest_head": {
+      "palette": {
+        "h": "#3d2516",
+        "s": "#f2c19b",
+        "d": "#c98e68",
+        "e": "#1b1418",
+        "c": "#99221c",
+        "m": "#d4d8df",
+        "r": "#c44b24"
+      },
+      "rows": [
+        "...hhhhh....",
+        "..hssssss...",
+        "..hssesss...",
+        "..hssssss...",
+        "...dssssd...",
+        "...cccccc...",
+        "....cccc...."
+      ]
+    },
+    "redvest_torso": {
+      "palette": {
+        "s": "#f5d04c",
+        "d": "#c99c2a",
+        "v": "#d93026",
+        "b": "#e0b048"
+      },
+      "rows": [
+        "..svvvvvvs..",
+        ".ssvvvvvvss.",
+        ".ssvssssvss.",
+        ".ssvvvvvvss.",
+        "..svvvvvvs..",
+        "..dbbbbbbd..",
+        "..dddddddd.."
+      ]
+    },
+    "redvest_legs_idle": {
+      "palette": {
+        "p": "#3b6db3",
+        "d": "#254a7d",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "..pppddppp..",
+        "..pp....pp..",
+        "..pp....pp..",
+        ".sbb....bbs.",
+        ".bbb....bbb."
+      ]
+    },
+    "redvest_legs_run1": {
+      "palette": {
+        "p": "#3b6db3",
+        "d": "#254a7d",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        ".ppp....ppp.",
+        ".pp......pp.",
+        "sbb......pp.",
+        "bbb......bbs",
+        ".........bbb"
+      ]
+    },
+    "redvest_legs_run2": {
+      "palette": {
+        "p": "#3b6db3",
+        "d": "#254a7d",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "...pppppp...",
+        "...pp..pp...",
+        "..pp....pp..",
+        "..bb....bb..",
+        ".bbb....bbb."
+      ]
+    },
+    "redvest_arm": {
+      "palette": {
+        "s": "#f5d04c",
+        "d": "#c99c2a",
+        "k": "#f2c19b"
+      },
+      "rows": [
+        "sssskk",
+        "ddddkk",
+        ".ddd.."
+      ]
+    },
+    "sheriff_hat": {
+      "palette": {
+        "h": "#8c6943",
+        "d": "#5e4429",
+        "b": "#2e221b",
+        "s": "#ffe860"
+      },
+      "rows": [
+        "....hhh.hhh.....",
+        "....hhhsbhh.....",
+        "....hhhhhhh.....",
+        "....hbbbbbh.....",
+        ".dddddddddddddd."
+      ]
+    },
+    "sheriff_head": {
+      "palette": {
+        "h": "#c5ccd4",
+        "s": "#f2c19b",
+        "d": "#c98e68",
+        "e": "#1b1418",
+        "c": "#d93829",
+        "m": "#d4d8df",
+        "r": "#c44b24"
+      },
+      "rows": [
+        "...hhhhh....",
+        "..hssssss...",
+        "..hssesss...",
+        "..hssssss...",
+        "..hsmmmmms..",
+        "...dmmmmmd..",
+        "...ccccccc.."
+      ]
+    },
+    "sheriff_torso": {
+      "palette": {
+        "s": "#4c9e59",
+        "d": "#316e3b",
+        "v": "#3a7a44",
+        "b": "#e0b048"
+      },
+      "rows": [
+        "..svvvvvvs..",
+        ".ssvvvvvvss.",
+        ".ssvvvvvvss.",
+        ".ssvssssvss.",
+        "..svvvvvvs..",
+        "..dbbbbbbd..",
+        "..dddddddd.."
+      ]
+    },
+    "sheriff_legs_idle": {
+      "palette": {
+        "p": "#4f463d",
+        "d": "#332d27",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "..pppddppp..",
+        "..pp....pp..",
+        "..pp....pp..",
+        ".sbb....bbs.",
+        ".bbb....bbb."
+      ]
+    },
+    "sheriff_legs_run1": {
+      "palette": {
+        "p": "#4f463d",
+        "d": "#332d27",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        ".ppp....ppp.",
+        ".pp......pp.",
+        "sbb......pp.",
+        "bbb......bbs",
+        ".........bbb"
+      ]
+    },
+    "sheriff_legs_run2": {
+      "palette": {
+        "p": "#4f463d",
+        "d": "#332d27",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "...pppppp...",
+        "...pp..pp...",
+        "..pp....pp..",
+        "..bb....bb..",
+        ".bbb....bbb."
+      ]
+    },
+    "sheriff_arm": {
+      "palette": {
+        "s": "#4c9e59",
+        "d": "#316e3b",
+        "k": "#f2c19b"
+      },
+      "rows": [
+        "sssskk",
+        "ddddkk",
+        ".ddd.."
+      ]
+    },
+    "bandito_hat": {
+      "palette": {
+        "h": "#292430",
+        "d": "#16131a",
+        "b": "#d94c8a"
+      },
+      "rows": [
+        ".....hhhhh......",
+        "....hhhhhhh.....",
+        "....hbbbbbhh....",
+        ".hhhhhhhhhhhhhh.",
+        "dddddddddddddddd"
+      ]
+    },
+    "bandito_head": {
+      "palette": {
+        "h": "#1c1821",
+        "s": "#f2c19b",
+        "d": "#c98e68",
+        "e": "#1b1418",
+        "c": "#f0eef8",
+        "m": "#d4d8df",
+        "r": "#c44b24"
+      },
+      "rows": [
+        "...hhhhh....",
+        "..hssssss...",
+        "..hssesss...",
+        "..hccccccs..",
+        "..hccccccs..",
+        "...cccccc...",
+        "...cccccc..."
+      ]
+    },
+    "bandito_torso": {
+      "palette": {
+        "s": "#e6d8f2",
+        "d": "#663494",
+        "v": "#8c44c7",
+        "b": "#e0b048"
+      },
+      "rows": [
+        "..vvvvvvvv..",
+        ".vvvssssvvv.",
+        ".vvvvvvvvvv.",
+        ".vssssssssv.",
+        "vvvvvvvvvvvv",
+        "dsvvvvvvvvsd",
+        ".ddvvvvvvdd."
+      ]
+    },
+    "bandito_legs_idle": {
+      "palette": {
+        "p": "#302b38",
+        "d": "#1e1a24",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "..pppddppp..",
+        "..pp....pp..",
+        "..pp....pp..",
+        ".sbb....bbs.",
+        ".bbb....bbb."
+      ]
+    },
+    "bandito_legs_run1": {
+      "palette": {
+        "p": "#302b38",
+        "d": "#1e1a24",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        ".ppp....ppp.",
+        ".pp......pp.",
+        "sbb......pp.",
+        "bbb......bbs",
+        ".........bbb"
+      ]
+    },
+    "bandito_legs_run2": {
+      "palette": {
+        "p": "#302b38",
+        "d": "#1e1a24",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "...pppppp...",
+        "...pp..pp...",
+        "..pp....pp..",
+        "..bb....bb..",
+        ".bbb....bbb."
+      ]
+    },
+    "bandito_arm": {
+      "palette": {
+        "s": "#e6d8f2",
+        "d": "#663494",
+        "k": "#f2c19b"
+      },
+      "rows": [
+        "sssskk",
+        "ddddkk",
+        ".ddd.."
+      ]
+    },
+    "prospector_hat": {
+      "palette": {
+        "h": "#6e5c4b",
+        "d": "#4a3d31",
+        "b": "#c97b3e"
+      },
+      "rows": [
+        ".....hhhhh......",
+        "....hhhhhhh.....",
+        "...hhhhhhhhh....",
+        "...hbbbbbbbh....",
+        "..ddddddddddd..."
+      ]
+    },
+    "prospector_head": {
+      "palette": {
+        "h": "#c44b24",
+        "s": "#f2c19b",
+        "d": "#c98e68",
+        "e": "#1b1418",
+        "c": "#d97832",
+        "m": "#d4d8df",
+        "r": "#c44b24"
+      },
+      "rows": [
+        "...hhhhh....",
+        "..hssssss...",
+        "..hssesss...",
+        "..hsrrrrrs..",
+        "..hrrrrrrs..",
+        "...rrrrrr...",
+        "....rrrr...."
+      ]
+    },
+    "prospector_torso": {
+      "palette": {
+        "s": "#99643d",
+        "d": "#6b4226",
+        "v": "#7d4d2c",
+        "b": "#e0b048"
+      },
+      "rows": [
+        "..svvvvvvs..",
+        ".ssvvvvvvss.",
+        ".ssvvvvvvss.",
+        ".ssvssssvss.",
+        "..svvvvvvs..",
+        "..dbbbbbbd..",
+        "..dddddddd.."
+      ]
+    },
+    "prospector_legs_idle": {
+      "palette": {
+        "p": "#524438",
+        "d": "#362c24",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "..pppddppp..",
+        "..pp....pp..",
+        "..pp....pp..",
+        ".sbb....bbs.",
+        ".bbb....bbb."
+      ]
+    },
+    "prospector_legs_run1": {
+      "palette": {
+        "p": "#524438",
+        "d": "#362c24",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        ".ppp....ppp.",
+        ".pp......pp.",
+        "sbb......pp.",
+        "bbb......bbs",
+        ".........bbb"
+      ]
+    },
+    "prospector_legs_run2": {
+      "palette": {
+        "p": "#524438",
+        "d": "#362c24",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "...pppppp...",
+        "...pp..pp...",
+        "..pp....pp..",
+        "..bb....bb..",
+        ".bbb....bbb."
+      ]
+    },
+    "prospector_arm": {
+      "palette": {
+        "s": "#99643d",
+        "d": "#6b4226",
+        "k": "#f2c19b"
+      },
+      "rows": [
+        "sssskk",
+        "ddddkk",
+        ".ddd.."
+      ]
+    },
+    "calamity_hat": {
+      "palette": {
+        "h": "#4a3f54",
+        "d": "#2e2636",
+        "b": "#ff70a6",
+        "f": "#ff70a6"
+      },
+      "rows": [
+        "....ff..........",
+        ".....fhhhhh.....",
+        "....hhhhhhh.....",
+        "...hbbbbbbbh....",
+        ".dddddddddddddd."
+      ]
+    },
+    "calamity_head": {
+      "palette": {
+        "h": "#382218",
+        "s": "#f2c19b",
+        "d": "#c98e68",
+        "e": "#1b1418",
+        "c": "#2b2436",
+        "m": "#d4d8df",
+        "r": "#c44b24"
+      },
+      "rows": [
+        "...hhhhh....",
+        "..hssssss...",
+        "..hssesss...",
+        "..hssssss...",
+        "...dssssd...",
+        "...cccccc...",
+        "....cccc...."
+      ]
+    },
+    "calamity_torso": {
+      "palette": {
+        "s": "#34b5b0",
+        "d": "#217d79",
+        "v": "#288f8a",
+        "b": "#e0b048"
+      },
+      "rows": [
+        "..svvvvvvs..",
+        ".ssvvvvvvss.",
+        ".ssvvvvvvss.",
+        ".ssvssssvss.",
+        "..svvvvvvs..",
+        "..dbbbbbbd..",
+        "..dddddddd.."
+      ]
+    },
+    "calamity_legs_idle": {
+      "palette": {
+        "p": "#3b374d",
+        "d": "#252233",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "..pppddppp..",
+        "..pp....pp..",
+        "..pp....pp..",
+        ".sbb....bbs.",
+        ".bbb....bbb."
+      ]
+    },
+    "calamity_legs_run1": {
+      "palette": {
+        "p": "#3b374d",
+        "d": "#252233",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        ".ppp....ppp.",
+        ".pp......pp.",
+        "sbb......pp.",
+        "bbb......bbs",
+        ".........bbb"
+      ]
+    },
+    "calamity_legs_run2": {
+      "palette": {
+        "p": "#3b374d",
+        "d": "#252233",
+        "b": "#4a2b18",
+        "s": "#f5d04c"
+      },
+      "rows": [
+        "..pppppppp..",
+        "...pppppp...",
+        "...pp..pp...",
+        "..pp....pp..",
+        "..bb....bb..",
+        ".bbb....bbb."
+      ]
+    },
+    "calamity_arm": {
+      "palette": {
+        "s": "#34b5b0",
+        "d": "#217d79",
+        "k": "#f2c19b"
+      },
+      "rows": [
+        "sssskk",
+        "ddddkk",
+        ".ddd.."
+      ]
+    },
+    "wpn_revolver": {
+      "palette": {
+        "m": "#b5c2cc",
+        "d": "#667480",
+        "w": "#8c522b"
+      },
+      "rows": [
+        "..mmmmmm",
+        ".mddddmm",
+        ".wwm....",
+        "ww......"
+      ]
+    },
+    "wpn_dual": {
+      "palette": {
+        "m": "#d4e0e8",
+        "d": "#758594",
+        "w": "#a66232",
+        "g": "#ffe860"
+      },
+      "rows": [
+        "..mmmmmm",
+        ".gddddmm",
+        ".wwm....",
+        "..mmmmmm",
+        ".wwddddm"
+      ]
+    },
+    "wpn_shotgun": {
+      "palette": {
+        "m": "#8c99a6",
+        "d": "#4f5a66",
+        "w": "#8c4f26",
+        "b": "#5c3116"
+      },
+      "rows": [
+        "...mmmmmmmmmm",
+        "wwddddddddmmm",
+        "bbwww........"
+      ]
+    },
+    "wpn_rifle": {
+      "palette": {
+        "m": "#b8c8d4",
+        "d": "#5d6b78",
+        "w": "#9e5a2c",
+        "g": "#e0b048"
+      },
+      "rows": [
+        "....mmmmmmmmmmmm",
+        "wwwggdddddddddd.",
+        "www............."
+      ]
+    },
+    "wpn_dynamite": {
+      "palette": {
+        "r": "#e0362a",
+        "d": "#9e1f17",
+        "b": "#2b2626",
+        "f": "#ffe860",
+        "w": "#f2e4c4"
+      },
+      "rows": [
+        ".....f..",
+        "....w...",
+        "..rbrbr.",
+        "..rdrdr.",
+        "..rbrbr.",
+        "..rdrdr."
+      ]
+    },
+    "wpn_golden": {
+      "palette": {
+        "g": "#fff064",
+        "d": "#d99e26",
+        "s": "#ffffff",
+        "w": "#f5f0e6"
+      },
+      "rows": [
+        "..gsgggggg",
+        ".gddddddgg",
+        ".wwg......",
+        "ww........"
+      ]
+    },
+    "prop_crate": {
+      "palette": {
+        "a": "#b87a42",
+        "b": "#8c5628",
+        "c": "#5c3618",
+        "d": "#d49a60"
+      },
+      "rows": [
+        "cccccccccccccccc",
+        "cddddddddddddddc",
+        "cdaaaabaaabaaadc",
+        "cdaaabaabaaabddc",
+        "cdabaaabaaabaadc",
+        "cdbaaaaabaaaabdc",
+        "cdaaaaaabaaaaadc",
+        "cddddddddddddddc",
+        "cdaaaaaabaaaaadc",
+        "cdbaaaaabaaaabdc",
+        "cdabaaabaaabaadc",
+        "cdaaabaabaaabddc",
+        "cdaaaabaaabaaadc",
+        "cbbbbbbbbbbbbbbc",
+        "cbbbbbbbbbbbbbbc",
+        "cccccccccccccccc"
+      ]
+    },
+    "prop_weapon_crate": {
+      "palette": {
+        "a": "#d49a42",
+        "b": "#9e6822",
+        "c": "#4a2b10",
+        "g": "#fff064",
+        "r": "#d93829"
+      },
+      "rows": [
+        "cccccccccccccc",
+        "cggggggggggggc",
+        "cgaaaarraaaagc",
+        "cgaaaarraaaagc",
+        "cgaarrrrrraagc",
+        "cgaarrrrrraagc",
+        "cgaaaarraaaagc",
+        "cgaaaarraaaagc",
+        "cbbbbbbbbbbbbc",
+        "cccccccccccccc"
+      ]
+    },
+    "prop_tnt": {
+      "palette": {
+        "r": "#d93829",
+        "d": "#8c1d14",
+        "m": "#4a525c",
+        "w": "#fff5d6",
+        "k": "#1c181a"
+      },
+      "rows": [
+        "..mmmmmmmmmm..",
+        ".mrrrrrrrrrrm.",
+        ".mrrrrrrrrrrm.",
+        ".mddddddddddm.",
+        ".mwwwwwwwwwwm.",
+        ".mwkwwkwwkwwm.",
+        ".mwkwwkkwkwwm.",
+        ".mwkwwkwwkwwm.",
+        ".mwwwwwwwwwwm.",
+        ".mddddddddddm.",
+        ".mrrrrrrrrrrm.",
+        ".mrrrrrrrrrrm.",
+        ".mddddddddddm.",
+        "..mmmmmmmmmm.."
+      ]
+    },
+    "prop_table": {
+      "palette": {
+        "a": "#a66838",
+        "b": "#734420",
+        "c": "#472812"
+      },
+      "rows": [
+        "cccccccccccccccccccccc",
+        "caaaaaaaaaaaaaaaaaaaac",
+        "cbbbbbbbbbbbbbbbbbbbbc",
+        "cccccccccccccccccccccc",
+        "..cbb............bbc..",
+        "..cbb............bbc..",
+        "..cbb............bbc..",
+        "..cbb............bbc..",
+        "..cbb............bbc..",
+        "..ccc............ccc.."
+      ]
+    },
+    "prop_hay": {
+      "palette": {
+        "a": "#e8c454",
+        "b": "#c4992d",
+        "c": "#8c6618",
+        "r": "#b53a28"
+      },
+      "rows": [
+        ".cccccccccccccc.",
+        "caaaaraaaaraaaac",
+        "cabbarabbarabbac",
+        "caaaaraaaaraaaac",
+        "cbbbbrbbbbrbbbbc",
+        "caaaaraaaaraaaac",
+        "cbbbbrbbbbrbbbbc",
+        "caaaaraaaaraaaac",
+        "cbbbbrbbbbrbbbbc",
+        ".cccccccccccccc."
+      ]
+    },
+    "prop_cactus": {
+      "palette": {
+        "g": "#4da64c",
+        "d": "#2c6e2f",
+        "l": "#82d46e",
+        "s": "#e8e4c5"
+      },
+      "rows": [
+        ".....gggg.....",
+        "....glggdg....",
+        "....gldgdg..gg",
+        "gg..glggdg.gld",
+        "gld.glggdg.gld",
+        "gld.glggdggld.",
+        ".gldglggdgdd..",
+        "..ggggggdg....",
+        "....glggdg....",
+        "....glggdg....",
+        "....glggdg....",
+        "....glggdg....",
+        "....glggdg....",
+        "....gddddg...."
+      ]
+    },
+    "prop_bounty": {
+      "palette": {
+        "g": "#ffe860",
+        "d": "#c98e22",
+        "b": "#8c5618",
+        "r": "#d93829",
+        "s": "#ffffff"
+      },
+      "rows": [
+        "....gggg....",
+        "...gddddg...",
+        "....rrrr....",
+        "..gggggggg..",
+        ".ggsggggddg.",
+        ".ggbggggddg.",
+        ".ggbggggddg.",
+        ".ggdddddddg.",
+        "..dddddddd.."
+      ]
+    },
+    "prop_star": {
+      "palette": {
+        "g": "#fff064",
+        "d": "#d9981e",
+        "s": "#ffffff"
+      },
+      "rows": [
+        "....g....",
+        "...gsg...",
+        "ggggsgggg",
+        ".gggsggg.",
+        "..ggggg..",
+        "..ggdgg..",
+        ".gg...gg.",
+        "dd.....dd"
+      ]
+    },
+    "prop_bell": {
+      "palette": {
+        "g": "#f2c84b",
+        "d": "#a6761c",
+        "s": "#fff4a8",
+        "k": "#3b2b18"
+      },
+      "rows": [
+        ".....kkkk.....",
+        "....gggggg....",
+        "...gsggggdg...",
+        "...gsggggdg...",
+        "..gsggggggdg..",
+        "..gsggggggdg..",
+        ".gsggggggggdg.",
+        ".gggggggggggg.",
+        "dddddddddddddd",
+        "......kk......"
+      ]
+    },
+    "prop_chandelier": {
+      "palette": {
+        "g": "#e0b048",
+        "d": "#8c621c",
+        "f": "#fff064",
+        "o": "#ff7828",
+        "w": "#fff5e0"
+      },
+      "rows": [
+        "..f.......f.......f..",
+        "..o.......o.......o..",
+        "..w.......w.......w..",
+        ".ggg.....ggg.....ggg.",
+        "..ggggggggggggggggg..",
+        "....ddddgggggdddd....",
+        "........ddddd........"
+      ]
+    },
+    "prop_minecart": {
+      "palette": {
+        "m": "#7d8a96",
+        "d": "#475059",
+        "l": "#b5c2cc",
+        "g": "#ffe860",
+        "k": "#22262b"
+      },
+      "rows": [
+        "....gggggg....",
+        ".llggggggggll.",
+        "mmmmmmmmmmmmmm",
+        "mddddddddddddm",
+        "mmmmmmmmmmmmmm",
+        ".mddddddddddm.",
+        "..mddddddddm..",
+        "..kk......kk..",
+        ".kllk....kllk.",
+        "..kk......kk.."
+      ]
+    }
+  },
+  "rigs": {
+    "kid": {
+      "w": 16,
+      "h": 22,
+      "ox": 8,
+      "oy": 22,
+      "parts": [
+        {
+          "id": "legs",
+          "part": "kid_legs_idle",
+          "x": 2,
+          "y": 16
+        },
+        {
+          "id": "torso",
+          "part": "kid_torso",
+          "x": 2,
+          "y": 10
+        },
+        {
+          "id": "head",
+          "part": "kid_head",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "id": "hat",
+          "part": "kid_hat",
+          "x": 0,
+          "y": 0,
+          "isHat": true
+        },
+        {
+          "id": "arm",
+          "part": "kid_arm",
+          "x": 8,
+          "y": 12
+        }
+      ],
+      "anims": {
+        "idle": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              1
+            ],
+            "head": [
+              0,
+              1
+            ],
+            "hat": [
+              0,
+              1
+            ],
+            "arm": [
+              0,
+              1
+            ]
+          }
+        ],
+        "run": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "kid_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -1
+            ],
+            "arm": [
+              1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "kid_legs_run2",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "kid_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              -1,
+              -1
+            ],
+            "arm": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "kid_legs_idle",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "jump": [
+          {
+            "legs": [
+              0,
+              -1
+            ],
+            "legsPart": "kid_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -2
+            ],
+            "arm": [
+              1,
+              -2
+            ]
+          }
+        ],
+        "crouch": [
+          {
+            "legs": [
+              0,
+              1
+            ],
+            "legsPart": "kid_legs_run2",
+            "torso": [
+              0,
+              4
+            ],
+            "head": [
+              0,
+              5
+            ],
+            "hat": [
+              0,
+              5
+            ],
+            "arm": [
+              1,
+              4
+            ]
+          }
+        ],
+        "roll": [
+          {
+            "legs": [
+              -2,
+              1
+            ],
+            "legsPart": "kid_legs_run1",
+            "torso": [
+              0,
+              5
+            ],
+            "head": [
+              2,
+              6
+            ],
+            "hat": [
+              2,
+              6
+            ],
+            "arm": [
+              2,
+              5
+            ]
+          },
+          {
+            "legs": [
+              2,
+              1
+            ],
+            "legsPart": "kid_legs_run2",
+            "torso": [
+              0,
+              6
+            ],
+            "head": [
+              -2,
+              6
+            ],
+            "hat": [
+              -2,
+              6
+            ],
+            "arm": [
+              -2,
+              5
+            ]
+          }
+        ],
+        "shoot": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -1,
+              0
+            ],
+            "hat": [
+              -1,
+              0
+            ],
+            "arm": [
+              2,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "hurt": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -2,
+              -1
+            ],
+            "hat": [
+              -2,
+              -2
+            ],
+            "arm": [
+              -2,
+              0
+            ]
+          }
+        ],
+        "ko": [
+          {
+            "legs": [
+              -3,
+              3
+            ],
+            "legsPart": "kid_legs_run1",
+            "torso": [
+              -1,
+              7
+            ],
+            "head": [
+              2,
+              9
+            ],
+            "hat": [
+              2,
+              9
+            ],
+            "arm": [
+              1,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    "redvest": {
+      "w": 16,
+      "h": 22,
+      "ox": 8,
+      "oy": 22,
+      "parts": [
+        {
+          "id": "legs",
+          "part": "redvest_legs_idle",
+          "x": 2,
+          "y": 16
+        },
+        {
+          "id": "torso",
+          "part": "redvest_torso",
+          "x": 2,
+          "y": 10
+        },
+        {
+          "id": "head",
+          "part": "redvest_head",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "id": "hat",
+          "part": "redvest_hat",
+          "x": 0,
+          "y": 0,
+          "isHat": true
+        },
+        {
+          "id": "arm",
+          "part": "redvest_arm",
+          "x": 8,
+          "y": 12
+        }
+      ],
+      "anims": {
+        "idle": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              1
+            ],
+            "head": [
+              0,
+              1
+            ],
+            "hat": [
+              0,
+              1
+            ],
+            "arm": [
+              0,
+              1
+            ]
+          }
+        ],
+        "run": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "redvest_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -1
+            ],
+            "arm": [
+              1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "redvest_legs_run2",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "redvest_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              -1,
+              -1
+            ],
+            "arm": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "redvest_legs_idle",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "jump": [
+          {
+            "legs": [
+              0,
+              -1
+            ],
+            "legsPart": "redvest_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -2
+            ],
+            "arm": [
+              1,
+              -2
+            ]
+          }
+        ],
+        "crouch": [
+          {
+            "legs": [
+              0,
+              1
+            ],
+            "legsPart": "redvest_legs_run2",
+            "torso": [
+              0,
+              4
+            ],
+            "head": [
+              0,
+              5
+            ],
+            "hat": [
+              0,
+              5
+            ],
+            "arm": [
+              1,
+              4
+            ]
+          }
+        ],
+        "roll": [
+          {
+            "legs": [
+              -2,
+              1
+            ],
+            "legsPart": "redvest_legs_run1",
+            "torso": [
+              0,
+              5
+            ],
+            "head": [
+              2,
+              6
+            ],
+            "hat": [
+              2,
+              6
+            ],
+            "arm": [
+              2,
+              5
+            ]
+          },
+          {
+            "legs": [
+              2,
+              1
+            ],
+            "legsPart": "redvest_legs_run2",
+            "torso": [
+              0,
+              6
+            ],
+            "head": [
+              -2,
+              6
+            ],
+            "hat": [
+              -2,
+              6
+            ],
+            "arm": [
+              -2,
+              5
+            ]
+          }
+        ],
+        "shoot": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -1,
+              0
+            ],
+            "hat": [
+              -1,
+              0
+            ],
+            "arm": [
+              2,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "hurt": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -2,
+              -1
+            ],
+            "hat": [
+              -2,
+              -2
+            ],
+            "arm": [
+              -2,
+              0
+            ]
+          }
+        ],
+        "ko": [
+          {
+            "legs": [
+              -3,
+              3
+            ],
+            "legsPart": "redvest_legs_run1",
+            "torso": [
+              -1,
+              7
+            ],
+            "head": [
+              2,
+              9
+            ],
+            "hat": [
+              2,
+              9
+            ],
+            "arm": [
+              1,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    "sheriff": {
+      "w": 16,
+      "h": 22,
+      "ox": 8,
+      "oy": 22,
+      "parts": [
+        {
+          "id": "legs",
+          "part": "sheriff_legs_idle",
+          "x": 2,
+          "y": 16
+        },
+        {
+          "id": "torso",
+          "part": "sheriff_torso",
+          "x": 2,
+          "y": 10
+        },
+        {
+          "id": "head",
+          "part": "sheriff_head",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "id": "hat",
+          "part": "sheriff_hat",
+          "x": 0,
+          "y": 0,
+          "isHat": true
+        },
+        {
+          "id": "arm",
+          "part": "sheriff_arm",
+          "x": 8,
+          "y": 12
+        }
+      ],
+      "anims": {
+        "idle": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              1
+            ],
+            "head": [
+              0,
+              1
+            ],
+            "hat": [
+              0,
+              1
+            ],
+            "arm": [
+              0,
+              1
+            ]
+          }
+        ],
+        "run": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "sheriff_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -1
+            ],
+            "arm": [
+              1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "sheriff_legs_run2",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "sheriff_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              -1,
+              -1
+            ],
+            "arm": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "sheriff_legs_idle",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "jump": [
+          {
+            "legs": [
+              0,
+              -1
+            ],
+            "legsPart": "sheriff_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -2
+            ],
+            "arm": [
+              1,
+              -2
+            ]
+          }
+        ],
+        "crouch": [
+          {
+            "legs": [
+              0,
+              1
+            ],
+            "legsPart": "sheriff_legs_run2",
+            "torso": [
+              0,
+              4
+            ],
+            "head": [
+              0,
+              5
+            ],
+            "hat": [
+              0,
+              5
+            ],
+            "arm": [
+              1,
+              4
+            ]
+          }
+        ],
+        "roll": [
+          {
+            "legs": [
+              -2,
+              1
+            ],
+            "legsPart": "sheriff_legs_run1",
+            "torso": [
+              0,
+              5
+            ],
+            "head": [
+              2,
+              6
+            ],
+            "hat": [
+              2,
+              6
+            ],
+            "arm": [
+              2,
+              5
+            ]
+          },
+          {
+            "legs": [
+              2,
+              1
+            ],
+            "legsPart": "sheriff_legs_run2",
+            "torso": [
+              0,
+              6
+            ],
+            "head": [
+              -2,
+              6
+            ],
+            "hat": [
+              -2,
+              6
+            ],
+            "arm": [
+              -2,
+              5
+            ]
+          }
+        ],
+        "shoot": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -1,
+              0
+            ],
+            "hat": [
+              -1,
+              0
+            ],
+            "arm": [
+              2,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "hurt": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -2,
+              -1
+            ],
+            "hat": [
+              -2,
+              -2
+            ],
+            "arm": [
+              -2,
+              0
+            ]
+          }
+        ],
+        "ko": [
+          {
+            "legs": [
+              -3,
+              3
+            ],
+            "legsPart": "sheriff_legs_run1",
+            "torso": [
+              -1,
+              7
+            ],
+            "head": [
+              2,
+              9
+            ],
+            "hat": [
+              2,
+              9
+            ],
+            "arm": [
+              1,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    "bandito": {
+      "w": 16,
+      "h": 22,
+      "ox": 8,
+      "oy": 22,
+      "parts": [
+        {
+          "id": "legs",
+          "part": "bandito_legs_idle",
+          "x": 2,
+          "y": 16
+        },
+        {
+          "id": "torso",
+          "part": "bandito_torso",
+          "x": 2,
+          "y": 10
+        },
+        {
+          "id": "head",
+          "part": "bandito_head",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "id": "hat",
+          "part": "bandito_hat",
+          "x": 0,
+          "y": 0,
+          "isHat": true
+        },
+        {
+          "id": "arm",
+          "part": "bandito_arm",
+          "x": 8,
+          "y": 12
+        }
+      ],
+      "anims": {
+        "idle": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              1
+            ],
+            "head": [
+              0,
+              1
+            ],
+            "hat": [
+              0,
+              1
+            ],
+            "arm": [
+              0,
+              1
+            ]
+          }
+        ],
+        "run": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "bandito_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -1
+            ],
+            "arm": [
+              1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "bandito_legs_run2",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "bandito_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              -1,
+              -1
+            ],
+            "arm": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "bandito_legs_idle",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "jump": [
+          {
+            "legs": [
+              0,
+              -1
+            ],
+            "legsPart": "bandito_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -2
+            ],
+            "arm": [
+              1,
+              -2
+            ]
+          }
+        ],
+        "crouch": [
+          {
+            "legs": [
+              0,
+              1
+            ],
+            "legsPart": "bandito_legs_run2",
+            "torso": [
+              0,
+              4
+            ],
+            "head": [
+              0,
+              5
+            ],
+            "hat": [
+              0,
+              5
+            ],
+            "arm": [
+              1,
+              4
+            ]
+          }
+        ],
+        "roll": [
+          {
+            "legs": [
+              -2,
+              1
+            ],
+            "legsPart": "bandito_legs_run1",
+            "torso": [
+              0,
+              5
+            ],
+            "head": [
+              2,
+              6
+            ],
+            "hat": [
+              2,
+              6
+            ],
+            "arm": [
+              2,
+              5
+            ]
+          },
+          {
+            "legs": [
+              2,
+              1
+            ],
+            "legsPart": "bandito_legs_run2",
+            "torso": [
+              0,
+              6
+            ],
+            "head": [
+              -2,
+              6
+            ],
+            "hat": [
+              -2,
+              6
+            ],
+            "arm": [
+              -2,
+              5
+            ]
+          }
+        ],
+        "shoot": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -1,
+              0
+            ],
+            "hat": [
+              -1,
+              0
+            ],
+            "arm": [
+              2,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "hurt": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -2,
+              -1
+            ],
+            "hat": [
+              -2,
+              -2
+            ],
+            "arm": [
+              -2,
+              0
+            ]
+          }
+        ],
+        "ko": [
+          {
+            "legs": [
+              -3,
+              3
+            ],
+            "legsPart": "bandito_legs_run1",
+            "torso": [
+              -1,
+              7
+            ],
+            "head": [
+              2,
+              9
+            ],
+            "hat": [
+              2,
+              9
+            ],
+            "arm": [
+              1,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    "prospector": {
+      "w": 16,
+      "h": 22,
+      "ox": 8,
+      "oy": 22,
+      "parts": [
+        {
+          "id": "legs",
+          "part": "prospector_legs_idle",
+          "x": 2,
+          "y": 16
+        },
+        {
+          "id": "torso",
+          "part": "prospector_torso",
+          "x": 2,
+          "y": 10
+        },
+        {
+          "id": "head",
+          "part": "prospector_head",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "id": "hat",
+          "part": "prospector_hat",
+          "x": 0,
+          "y": 0,
+          "isHat": true
+        },
+        {
+          "id": "arm",
+          "part": "prospector_arm",
+          "x": 8,
+          "y": 12
+        }
+      ],
+      "anims": {
+        "idle": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              1
+            ],
+            "head": [
+              0,
+              1
+            ],
+            "hat": [
+              0,
+              1
+            ],
+            "arm": [
+              0,
+              1
+            ]
+          }
+        ],
+        "run": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "prospector_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -1
+            ],
+            "arm": [
+              1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "prospector_legs_run2",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "prospector_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              -1,
+              -1
+            ],
+            "arm": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "prospector_legs_idle",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "jump": [
+          {
+            "legs": [
+              0,
+              -1
+            ],
+            "legsPart": "prospector_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -2
+            ],
+            "arm": [
+              1,
+              -2
+            ]
+          }
+        ],
+        "crouch": [
+          {
+            "legs": [
+              0,
+              1
+            ],
+            "legsPart": "prospector_legs_run2",
+            "torso": [
+              0,
+              4
+            ],
+            "head": [
+              0,
+              5
+            ],
+            "hat": [
+              0,
+              5
+            ],
+            "arm": [
+              1,
+              4
+            ]
+          }
+        ],
+        "roll": [
+          {
+            "legs": [
+              -2,
+              1
+            ],
+            "legsPart": "prospector_legs_run1",
+            "torso": [
+              0,
+              5
+            ],
+            "head": [
+              2,
+              6
+            ],
+            "hat": [
+              2,
+              6
+            ],
+            "arm": [
+              2,
+              5
+            ]
+          },
+          {
+            "legs": [
+              2,
+              1
+            ],
+            "legsPart": "prospector_legs_run2",
+            "torso": [
+              0,
+              6
+            ],
+            "head": [
+              -2,
+              6
+            ],
+            "hat": [
+              -2,
+              6
+            ],
+            "arm": [
+              -2,
+              5
+            ]
+          }
+        ],
+        "shoot": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -1,
+              0
+            ],
+            "hat": [
+              -1,
+              0
+            ],
+            "arm": [
+              2,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "hurt": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -2,
+              -1
+            ],
+            "hat": [
+              -2,
+              -2
+            ],
+            "arm": [
+              -2,
+              0
+            ]
+          }
+        ],
+        "ko": [
+          {
+            "legs": [
+              -3,
+              3
+            ],
+            "legsPart": "prospector_legs_run1",
+            "torso": [
+              -1,
+              7
+            ],
+            "head": [
+              2,
+              9
+            ],
+            "hat": [
+              2,
+              9
+            ],
+            "arm": [
+              1,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    "calamity": {
+      "w": 16,
+      "h": 22,
+      "ox": 8,
+      "oy": 22,
+      "parts": [
+        {
+          "id": "legs",
+          "part": "calamity_legs_idle",
+          "x": 2,
+          "y": 16
+        },
+        {
+          "id": "torso",
+          "part": "calamity_torso",
+          "x": 2,
+          "y": 10
+        },
+        {
+          "id": "head",
+          "part": "calamity_head",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "id": "hat",
+          "part": "calamity_hat",
+          "x": 0,
+          "y": 0,
+          "isHat": true
+        },
+        {
+          "id": "arm",
+          "part": "calamity_arm",
+          "x": 8,
+          "y": 12
+        }
+      ],
+      "anims": {
+        "idle": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              1
+            ],
+            "head": [
+              0,
+              1
+            ],
+            "hat": [
+              0,
+              1
+            ],
+            "arm": [
+              0,
+              1
+            ]
+          }
+        ],
+        "run": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "calamity_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -1
+            ],
+            "arm": [
+              1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "calamity_legs_run2",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "calamity_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              -1,
+              -1
+            ],
+            "arm": [
+              -1,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "legsPart": "calamity_legs_idle",
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "jump": [
+          {
+            "legs": [
+              0,
+              -1
+            ],
+            "legsPart": "calamity_legs_run1",
+            "torso": [
+              0,
+              -1
+            ],
+            "head": [
+              0,
+              -1
+            ],
+            "hat": [
+              0,
+              -2
+            ],
+            "arm": [
+              1,
+              -2
+            ]
+          }
+        ],
+        "crouch": [
+          {
+            "legs": [
+              0,
+              1
+            ],
+            "legsPart": "calamity_legs_run2",
+            "torso": [
+              0,
+              4
+            ],
+            "head": [
+              0,
+              5
+            ],
+            "hat": [
+              0,
+              5
+            ],
+            "arm": [
+              1,
+              4
+            ]
+          }
+        ],
+        "roll": [
+          {
+            "legs": [
+              -2,
+              1
+            ],
+            "legsPart": "calamity_legs_run1",
+            "torso": [
+              0,
+              5
+            ],
+            "head": [
+              2,
+              6
+            ],
+            "hat": [
+              2,
+              6
+            ],
+            "arm": [
+              2,
+              5
+            ]
+          },
+          {
+            "legs": [
+              2,
+              1
+            ],
+            "legsPart": "calamity_legs_run2",
+            "torso": [
+              0,
+              6
+            ],
+            "head": [
+              -2,
+              6
+            ],
+            "hat": [
+              -2,
+              6
+            ],
+            "arm": [
+              -2,
+              5
+            ]
+          }
+        ],
+        "shoot": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -1,
+              0
+            ],
+            "hat": [
+              -1,
+              0
+            ],
+            "arm": [
+              2,
+              -1
+            ]
+          },
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              0,
+              0
+            ],
+            "head": [
+              0,
+              0
+            ],
+            "hat": [
+              0,
+              0
+            ],
+            "arm": [
+              0,
+              0
+            ]
+          }
+        ],
+        "hurt": [
+          {
+            "legs": [
+              0,
+              0
+            ],
+            "torso": [
+              -1,
+              0
+            ],
+            "head": [
+              -2,
+              -1
+            ],
+            "hat": [
+              -2,
+              -2
+            ],
+            "arm": [
+              -2,
+              0
+            ]
+          }
+        ],
+        "ko": [
+          {
+            "legs": [
+              -3,
+              3
+            ],
+            "legsPart": "calamity_legs_run1",
+            "torso": [
+              -1,
+              7
+            ],
+            "head": [
+              2,
+              9
+            ],
+            "hat": [
+              2,
+              9
+            ],
+            "arm": [
+              1,
+              8
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
